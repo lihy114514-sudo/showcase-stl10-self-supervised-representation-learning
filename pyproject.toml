@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stl10-self-supervised-representation-learning"
+version = "0.1.0"
+description = "A clean-room, CPU-friendly self-supervised representation learning project on STL-10."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "scikit-learn>=1.4",
+  "torch>=2.3",
+  "torchvision>=0.18",
+  "plotly>=5.20",
+  "streamlit>=1.35",
+  "pytest>=8.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
